@@ -1,11 +1,14 @@
-Order My Food is an application which solely created by me. It is based on Microservices architecture. I have used Spring boot framework to develop a different MS and used jenkins, docker and Mini kubernates to build, deploy and scale my microservices replicas. 
+### Order My Food – Microservices-Based Food Ordering Application
 
-OMF is having below services: 
+Designed and developed a full-stack food ordering application using **Java, Spring Boot, and Microservices Architecture**. The application follows a distributed architecture, with independent services responsible for user authentication, user management, food search, shopping cart operations, and order processing.
 
-1. OMF-user-authentication-service
-2. OMF-user-interface-service
-3. OMF-cart-service
-4. OMF-order-service
-5. OMF-user-service
-6. OMF-service-registry
-7. OMF-search-service.
+**Key Highlights:**
+- Designed and implemented seven independent microservices to separate core business functionalities.
+- Developed backend services using Spring Boot.
+- Implemented service registration and discovery using a dedicated Service Registry.
+- Containerized microservices using Docker.
+- Configured Jenkins for build and deployment automation.
+- Used Kubernetes (Minikube) to deploy, manage, and scale microservice replicas.
+- Developed a modular architecture to improve maintainability, scalability, and independent service deployment.
+
+**Technologies:** Java, Spring Boot, Microservices, Jenkins, Docker, Kubernetes, Minikube.
